@@ -1,47 +1,26 @@
-# Hi, I'm Farhan Morshed 👋
+# Farhan Morshed
 
-**Founder & CEO @ Cognisor AI** | Building AI products & automation | Organizer of Impact Series hackathons across Tokyo, Kyoto & Dhaka
+**Founder of Cognisor AI and PeerPortal · Tokyo, Japan**
 
-📍 Tokyo, Japan
+I build software for two communities I’m part of: students figuring out their next career move, and founders trying to get their first product into people’s hands. I study Digital Business & Innovation at Tokyo International University and organize hackathons across Tokyo, Kyoto, and Dhaka.
 
----
+[Portfolio](https://farhan.cognisorai.com/) · [LinkedIn](https://www.linkedin.com/in/farhan-morshed/) · [Email me](mailto:farhanmorshedwork@gmail.com)
 
-## 🚀 About Me
+## What I’m building
 
-I'm a founder and community builder working at the intersection of AI, automation, and startup ecosystems. I lead **Cognisor AI**, where we build AI-powered products and automation tools, and I organize the **Impact Series** — a set of hackathons and innovation events connecting student and startup talent across Japan and Bangladesh.
+- **[Cognisor AI](https://cognisorai.com/)** helps founders build a product, find teammates, and reach their first customers. Our [Impact Hackathons](https://impacthackathons.cognisorai.com/) bring builders together to work on ideas in person.
+- **[PeerPortal](https://peerportal.app/)** helps students prepare for interviews and find internships. Through our Japan Career Accelerator, students in Bangladesh can connect with mentors and explore remote opportunities with Japanese companies.
 
-- 🏢 Founder & CEO, Cognisor AI
-- 🎤 Organizer, Impact Tokyo / Impact Kyoto / Impact Dhaka hackathons
-- 🌏 Cross-border talent acquisition & HR solutions
-- 🎓 Founder, TIU Impact Next & Ujjibon
+## Selected public projects
 
-## 🛠️ What I Build
+| Explore the code | What you can do with it |
+| --- | --- |
+| **[Tokyo AI Summit](https://github.com/Morshedwork/tokyoaisummit)** | Build a personal conference schedule, buy a pass in yen, and check in with a QR code. Organizers manage speakers, ticket capacity, and admissions. |
+| **[TIU Bangladesh Student Society](https://github.com/Morshedwork/tiubss)** | Run a campus event from registration through the day itself. Volunteers can scan tickets at the door and track food orders at each stall. |
+| **[Stride English](https://github.com/Morshedwork/strideenglish)** | Work through everyday English lessons or practice for IELTS, SAT, and the Duolingo English Test. Learners can revisit mistakes and track progress across sessions. |
 
-- AI product development & automation workflows
-- Startup infrastructure and founder tools
-- Hackathon platforms and community programs
+I work mainly with **TypeScript, React, Cloudflare Workers, and D1**, with Firebase Authentication for community accounts and Stripe Checkout for paid event passes.
 
-## 📌 Featured Projects
+## Meet the community
 
-- **[Pritthy](https://pritthy.lovable.app)** — product build
-- **[Tokyo Hackathon Platform](https://tokyohacackathon.lovable.app)** — hackathon management platform
-- **[v0-job-portal-platform](https://github.com/Morshedwork/v0-job-portal-platform)** — job/internship portal with automated matching
-
-## 💻 Tech Stack
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhan-morshed/)
-[![X](https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/FMorshed007)
-📧 farhanmorshedwork@gmail.com
-
----
-
-⭐️ From [Morshedwork](https://github.com/Morshedwork)
+If you’re building a career tool for students or want to host a hackathon in Japan or Bangladesh, [get in touch](mailto:farhanmorshedwork@gmail.com). You can also explore the [Impact Tokyo project](https://github.com/Morshedwork/tokyohacackathon) to see one of our events.
